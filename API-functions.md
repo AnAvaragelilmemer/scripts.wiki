@@ -53,7 +53,7 @@ api:getasset(assetid)
 changes id into an rbxassetid://id, example:
 ```lua
 local id = api:getasset("2865227271")
-print(id)
+print(id) --prints "rbxassetid://2865227271"
 --you can also use it for getcustomasset
 local uhh = api:getasset("uhh.wav")
 print(id) --if you have uhh.wav in your workspace file, it will print "uhh.wav", else it will be "rbxassetid://uhh.wav"
