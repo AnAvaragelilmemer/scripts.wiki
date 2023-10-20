@@ -59,4 +59,16 @@ local uhh = api:getasset("uhh.wav")
 print(id) --if you have uhh.wav in your workspace file, it will print "uhh.wav", else it will be "rbxassetid://uhh.wav"
 ```
 
+***
+
+```lua
+api:GetPlayer(playername)
+```
+this will return the player that is similar to playername.
+```lua
+print(api:GetPlayer("GuYnamEd"))
+```
+prints the player that has "guynamed" in it, Capital letters dont matter
+ 
+
 
