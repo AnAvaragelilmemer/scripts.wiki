@@ -11,9 +11,11 @@ api:connect(signal,event)
 this gives a signal and the function, i cant explain it but heres some example
 ```lua
 local RunService = game:GetService("RunService")
-api:connect(RunService.RenderStepped,function()
+local printing = api:connect(RunService.RenderStepped,function()
 print("printing from bh api")
 end)
+task.wait(1)
+printing:Disconnect()
 ```
 
 #
@@ -68,7 +70,34 @@ this will return the player that is similar to playername.
 ```lua
 print(api:GetPlayer("GuYnamEd"))
 ```
-prints the player that has "guynamed" in it, Capital letters dont matter
+prints the player that has "guynamed" in it, Capital letters dont matter 
+```lua
+api:GetDevice()
+```
+Returns what your current device is
+```lua
+api:IsUserMobile()
+```
+Checks if the user is using a mobile device
+```lua
+api:TweenTeleport(cframe,time)
+```
+Tween Teleports to the cframe, and the time being how fast is the tweenteleport going to be
+```lua
+api:Teleport(cframe)
+```
+teleports to the cframe
+```lua
+api:LTeleport(cframe,speed,duration)
+```
+speed will be the speed of the lteleport (ONLY GO FROM 0.01 TO 1), duration being how long before lteleport stops.
+```lua
+api:GetPlaceUID()
+```
+returns the game's UniversalID, example:
+```lua
+print("Game's PlaceID: "..game.PlaceId.."\nGame's UID: "..api:GetPlaceUID())
+```
  
 
 
